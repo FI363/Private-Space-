@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560995393413",
+    "project_id": "farhaan-app",
+    "storage_bucket": "farhaan-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560995393413:android:6763afe3bdd00d35632eec",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdQ4U2VdDRLlEnYjF0rVgUYKWvFg25rok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
